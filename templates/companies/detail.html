@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="company-detail">
+    <h2>{{ company.name }}</h2>
+    <p><strong>Job Description:</strong><br>{{ company.job_description }}</p>
+    <p><strong>Salary Offered:</strong> {{ company.salary_offered }}</p>
+    <p><strong>Eligibility:</strong><br>{{ company.eligibility_criteria }}</p>
+    <a href="/companies/">← Back to Companies</a>
+</div>
+{% endblock %}

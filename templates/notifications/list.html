@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Notifications</h2>
+<div class="notifications">
+    {% for notification in notifications %}
+    <div class="notification-item">
+        <h4>{{ notification.title }}</h4>
+        <p>{{ notification.content }}</p>
+        <small>Posted on: {{ notification.created_at|date:"d M Y" }}</small>
+    </div>
+    {% empty %}
+    <p>No new notifications.</p>
+    {% endfor %}
+</div>
+{% endblock %}

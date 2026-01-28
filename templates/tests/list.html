@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Available Tests</h2>
+<ul>
+    {% for test in tests %}
+    <li>
+        <strong>{{ test.title }}</strong> (Created: {{ test.created_at|date:"d M Y" }})
+        <a href="/tests/attempt/{{ test.id }}/">Attempt Test</a>
+    </li>
+    {% empty %}
+    <li>No tests available.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

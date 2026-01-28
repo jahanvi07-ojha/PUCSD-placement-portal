@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="result">
+    <h2>Test Completed!</h2>
+    <p>Your Score: <strong>{{ score }} / {{ total }}</strong></p>
+    <p>Percentage: <strong>{{ percentage|floatformat:2 }}%</strong></p>
+    <a href="/tests/">Back to Tests</a>
+</div>
+{% endblock %}

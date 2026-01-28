@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Placement Preparation Materials</h2>
+<ul class="materials-list">
+    {% for material in materials %}
+    <li>
+        <strong>{{ material.title }}</strong><br>
+        {{ material.description }}<br>
+        <a href="{{ material.file.url }}" target="_blank">Download</a>
+    </li>
+    {% empty %}
+    <li>No materials available yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

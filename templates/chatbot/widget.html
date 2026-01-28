@@ -1,0 +1,15 @@
+<!-- templates/chatbot/widget.html -->
+{% load static %}
+
+<div id="chatbot-widget">
+    <div id="chatbot-header" onclick="toggleChat()">💬 Chat with Placement Assistant</div>
+    <div id="chatbot-body" style="display: none;">
+        <div id="chat-messages">
+            <div class="bot-message">Hello! How can I help you today?</div>
+        </div>
+        <input type="text" id="chat-input" placeholder="Type your query..." onkeypress="if(event.key==='Enter') sendMessage()">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="{% static 'js/chatbot.js' %}"></script>

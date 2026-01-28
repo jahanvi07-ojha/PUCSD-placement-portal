@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Recruiting Companies</h2>
+<div class="companies-grid">
+    {% for company in companies %}
+    <div class="company-card">
+        <h3>{{ company.name }}</h3>
+        <p><strong>Job Description:</strong> {{ company.job_description }}</p>
+        <p><strong>Salary Offered:</strong> {{ company.salary_offered }}</p>
+        <p><strong>Eligibility Criteria:</strong> {{ company.eligibility_criteria }}</p>
+        {% if company.visit_date %}
+            <p><strong>Visit Date:</strong> {{ company.visit_date }}</p>
+        {% endif %}
+        {% if user.is_authenticated and user.is_student %}
+            <button class="apply-btn">Apply Now</button>
+        {% endif %}
+    </div>
+    {% empty %}
+    <p>No companies visiting currently.</p>
+    {% endfor %}
+</div>
+{% endblock %}

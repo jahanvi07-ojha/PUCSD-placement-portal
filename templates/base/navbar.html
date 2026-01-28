@@ -1,0 +1,22 @@
+<!-- templates/base/navbar.html -->
+<nav class="navbar">
+    <div class="nav-brand">PUCSD Placement Cell</div>
+    <ul class="nav-links">
+        <li><a href="{% url 'home' %}">Home</a></li>
+        <li><a href="/companies/">Companies</a></li>
+        <li><a href="/tests/">Tests</a></li>
+        <li><a href="/materials/">Materials</a></li>
+        <li><a href="/notifications/">Notifications</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        {% if user.is_authenticated %}
+            {% if user.is_placement_member or user.is_superuser %}
+                <li><a href="{% url 'create_notification' %}">Create Notification</a></li>
+            {% endif %}
+            <li><a href="{% url 'profile' %}">Profile</a></li>
+            <li><a href="{% url 'logout' %}">Logout ({{ user.username }})</a></li>
+        {% else %}
+            <li><a href="{% url 'login' %}">Login</a></li>
+            <li><a href="{% url 'register' %}">Register</a></li>
+        {% endif %}
+    </ul>
+</nav>

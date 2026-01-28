@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Attempt Test: {{ test.title }}</h2>
+<form method="post">
+    {% csrf_token %}
+    {% for question in questions %}
+    <div class="question-card">
+        <p><strong>{{ forloop.counter }}. {{ question.text }}</strong></p>
+        <label><input type="radio" name="question_{{ question.id }}" value="A" required> A) {{ question.option_a }}</label><br>
+        <label><input type="radio" name="question_{{ question.id }}" value="B"> B) {{ question.option_b }}</label><br>
+        <label><input type="radio" name="question_{{ question.id }}" value="C"> C) {{ question.option_c }}</label><br>
+        <label><input type="radio" name="question_{{ question.id }}" value="D"> D) {{ question.option_d }}</label><br>
+    </div>
+    {% endfor %}
+    <button type="submit" class="submit-btn">Submit Test</button>
+</form>
+{% endblock %}

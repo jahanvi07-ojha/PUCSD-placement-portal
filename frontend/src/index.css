@@ -1,0 +1,226 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f4f6f9;
+}
+
+/* Sidebar - Dark Navy */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 280px;
+  height: 100vh;
+  background: #001f3f;
+  color: white;
+  padding: 30px 20px;
+  box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+}
+.sidebar-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.sidebar-menu {
+  list-style: none;
+}
+.sidebar-menu li {
+  margin-bottom: 10px;
+}
+.sidebar-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  display: block;
+  padding: 15px 20px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+.sidebar-menu a:hover {
+  background: #ff5722;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 280px;
+  padding: 40px;
+}
+
+/* Page Header */
+.page-header {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 2.8rem;
+  color: #001f3f;
+}
+
+/* Placement Table */
+.placement-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  border-radius: 20px;
+  overflow: hidden;
+}
+.placement-table th {
+  background: #001f3f;
+  color: white;
+  padding: 25px;
+  text-align: left;
+  font-size: 1.1rem;
+}
+.placement-table td {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+.placement-table tr:hover {
+  background: #f8f9fa;
+}
+.placement-table img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+.status-placed {
+  background: #4caf50;
+  color: white;
+}
+.status-pending {
+  background: #ff9800;
+  color: white;
+}
+.status-not-placed {
+  background: #f44336;
+  color: white;
+}
+
+/* Graph Section */
+.graph-section {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-top: 40px;
+  text-align: center;
+}
+.graph-section h2 {
+  font-size: 2.2rem;
+  color: #001f3f;
+  margin-bottom: 30px;
+}
+.auth-form {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.auth-form input {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+.auth-form button {
+  width: 100%;
+  padding: 15px;
+  background: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+/* index.css */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-primary: #1f2937;
+  --text-secondary: #4b5563;
+  --card-bg: #ffffff;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --success: #16a34a;
+  --danger: #dc2626;
+}
+
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --card-bg: #1e293b;
+  --border: #334155;
+  --primary: #60a5fa;
+  --success: #4ade80;
+  --danger: #f87171;
+}
+
+/* Apply variables */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.student-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  transition: all 0.3s;
+}
+
+.page-header {
+  color: var(--text-primary);
+}
+.sidebar {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #9ca3af #f3f4f6; /* Firefox */
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 10px;
+}
+
+.dark .sidebar::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #9ca3af;
+  border-radius: 10px;
+}
+
+.dark .sidebar::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+/* ... add more as needed for your components */
